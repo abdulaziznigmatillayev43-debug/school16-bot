@@ -1,0 +1,16 @@
+aiogram>=3.13,<4
+SQLAlchemy[asyncio]>=2.0.30,<2.1
+asyncpg>=0.29
+alembic>=1.13
+redis>=5.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic-settings>=2.4
+APScheduler>=3.10,<4
+PyJWT>=2.8
+aiosqlite>=0.20
+aiohttp>=3.9
+openpyxl>=3.1
+reportlab>=4.0
+pyotp>=2.9
+tzdata
